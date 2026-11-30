@@ -18,7 +18,7 @@
 *** for contributors-url, forks-url, etc. This is an optional, concise syntax you may use.
 *** https://www.markdownguide.org/basic-syntax/#reference-style-links
 -->
-[![Contributors][contributors-shield]][contributors-url]
+![Contributors][contributors-shield]
 [![project_license][license-shield]][license-url]
 
 
@@ -285,7 +285,6 @@ Distributed under the ISC License. See `LICENSE.txt` for more information.
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
 [contributors-shield]: https://img.shields.io/badge/CONTRIBUTORS-5-red?style=for-the-badge
-[contributors-url]: https://github.com/Come-Together-Compass/Come-Together-Compass-Showcase/graphs/contributors
 [forks-shield]: https://img.shields.io/github/forks/Come-Together-Compass/Come-Together-Compass-Showcase.svg?style=for-the-badge
 [forks-url]: https://github.com/Come-Together-Compass/Come-Together-Compass-Showcase/network/members
 [stars-shield]: https://img.shields.io/github/stars/Come-Together-Compass/Come-Together-Compass-Showcase.svg?style=for-the-badge
