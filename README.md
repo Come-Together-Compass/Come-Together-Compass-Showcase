@@ -19,11 +19,8 @@
 *** https://www.markdownguide.org/basic-syntax/#reference-style-links
 -->
 [![Contributors][contributors-shield]][contributors-url]
-[![Forks][forks-shield]][forks-url]
-[![Stargazers][stars-shield]][stars-url]
-[![Issues][issues-shield]][issues-url]
 [![project_license][license-shield]][license-url]
-[![LinkedIn][linkedin-shield]][linkedin-url]
+
 
 
 
@@ -38,8 +35,6 @@
 
   <p align="center">
     A community resource locator and intake platform developed for Community Pay It Forward (ASU Capstone Team #6).
-    <br />
-    <a href="https://github.com/Come-Together-Compass/Come-Together-Compass-Showcase"><strong>Explore the docs »</strong></a>
     <br />
     <br />
     <a href="https://github.com/Come-Together-Compass/Come-Together-Compass-Showcase">View Demo</a>
@@ -196,8 +191,6 @@ Come Together Compass provides three core access paths:
     <img src="assets/images/compass-preferences-preview.jpg" alt="Preferences Questionnaire" width="70%">
   </p>
 
-_For more examples, please refer to the [Documentation](https://github.com/Come-Together-Compass/Come-Together-Compass-Showcase)_
-
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
@@ -224,7 +217,6 @@ _For more examples, please refer to the [Documentation](https://github.com/Come-
 - [ ] Community groups and peer discussion forums
 - [ ] AWS cloud deployment and custom domain setup
 
-See the [open issues](https://github.com/Come-Together-Compass/Come-Together-Compass-Showcase/issues) for a full list of proposed features (and known issues).
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -233,9 +225,7 @@ See the [open issues](https://github.com/Come-Together-Compass/Come-Together-Com
 <!-- CONTRIBUTING -->
 ## Contributing
 
-Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
-
-If you have a suggestion that would make this better, please fork the repo and create a pull request. You can also simply open an issue with the tag "enhancement".
+If you have a suggestion that would make this better, please fork the repo and create a pull request. You can also open an issue with the tag "enhancement".
 Don't forget to give the project a star! Thanks again!
 
 1. Fork the Project
@@ -277,16 +267,6 @@ Distributed under the ISC License. See `LICENSE.txt` for more information.
 
 
 
-<!-- CONTACT -->
-## Contact
-
-Timothy Hansen - [@timothy_hansen](https://twitter.com) - t@tjhansen.net
-
-Project Link: [https://github.com/Come-Together-Compass/Come-Together-Compass-Showcase](https://github.com/Come-Together-Compass/Come-Together-Compass-Showcase)
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
 
 <!-- ACKNOWLEDGMENTS -->
 ## Acknowledgments
@@ -304,7 +284,7 @@ Project Link: [https://github.com/Come-Together-Compass/Come-Together-Compass-Sh
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-[contributors-shield]: https://img.shields.io/github/contributors/Come-Together-Compass/Come-Together-Compass-Showcase.svg?style=for-the-badge
+[contributors-shield]: https://img.shields.io/badge/CONTRIBUTORS-5-red?style=for-the-badge
 [contributors-url]: https://github.com/Come-Together-Compass/Come-Together-Compass-Showcase/graphs/contributors
 [forks-shield]: https://img.shields.io/github/forks/Come-Together-Compass/Come-Together-Compass-Showcase.svg?style=for-the-badge
 [forks-url]: https://github.com/Come-Together-Compass/Come-Together-Compass-Showcase/network/members
